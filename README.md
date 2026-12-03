@@ -182,10 +182,11 @@ invalid JSON-LD, incorrect sitemap membership or indexing the error page.
 The source template intentionally has an empty root and metadata placeholder;
 only the production build is prerendered. Deploy `dist/`, never the source template.
 
-Copy targets Loom media management and download automation, not competitive
-replacement of the *arr ecosystem. Compatibility shims are described with
-integration caveats. Movie torrents are discussed only in the context of
-permission, openly licensed/public-domain media and local law. Keep
+Copy focuses on Loom's media-management and download workflows. Present
+compatibility shims as optional integrations, describe their limits accurately,
+and avoid implying one-for-one feature parity. Movie torrents are discussed
+only in the context of permission, openly licensed/public-domain media and
+local law. Keep
 pre-release limitations visible; do not add invented ratings, usage figures,
 verification tokens or stable-release claims.
 
